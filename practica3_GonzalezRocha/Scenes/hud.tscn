@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://bopj7ufvp64fj"]
+
+[ext_resource type="Script" uid="uid://dlhd4ycbqarb2" path="res://scripts/hud.gd" id="1_e0onf"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_e0onf")
+
+[node name="CoinLabel" type="Label" parent="."]
+layout_mode = 1
+offset_right = 89.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(1, 0.1882353, 1, 1)
+theme_override_font_sizes/font_size = 40
+text = "Monedas: 0"
+metadata/_edit_use_anchors_ = true

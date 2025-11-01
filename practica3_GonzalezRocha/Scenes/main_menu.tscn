@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://d0mrfrx8tepdj"]
+
+[ext_resource type="Script" uid="uid://c74b4bfpg486q" path="res://scripts/main_menu.gd" id="1_28flt"]
+[ext_resource type="Texture2D" uid="uid://cqvygde8fb4h7" path="res://Materials/7dc9b608-2b9f-48cd-ba8c-16f20ed6a88b.png" id="2_48xlc"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_28flt")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 268.0
+offset_top = 262.0
+offset_right = 957.0
+offset_bottom = 718.0
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.8833994, 0.31906107, 1)
+theme_override_font_sizes/font_size = 30
+text = "Iniciar juego
+"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(645.5, 358.00003)
+scale = Vector2(0.83528644, 0.7050782)
+texture = ExtResource("2_48xlc")
